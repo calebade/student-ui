@@ -40,7 +40,7 @@ function App() {
       setResult(null);
 
       const res = await axios.post(
-        "http://127.0.0.1:5000/predict",
+        "https://student-api-mcm7.onrender.com/predict",
         {
           CA1: Number(form.CA1),
           CA2: Number(form.CA2),
